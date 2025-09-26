@@ -2,7 +2,7 @@
 
 ## 📋 Repository Details
 
-**Repository Name**: `ai-terminal-chat-app`
+**Repository Name**: `Aura-Hub`
 
 **Description**: 
 ```
@@ -60,7 +60,7 @@ After creating the repository, GitHub will show you commands. Use these:
 
 ```bash
 # Add the remote repository
-git remote add origin https://github.com/YOUR_USERNAME/ai-terminal-chat-app.git
+git remote add origin https://github.com/YOUR_USERNAME/Aura-Hub.git
 
 # Ensure you're on the main branch
 git branch -M main
